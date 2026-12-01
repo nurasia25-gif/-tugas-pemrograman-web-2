@@ -69,4 +69,11 @@ public function update(Request $request, Peran $peran)
 
     return to_route('peran.index')->with('success', 'Data peran berhasil diubah.');
 }
+
+public function destroy(Peran $peran)
+{
+    $peran->delete();
+
+    return to_route('peran.index')->with('success', 'Data peran berhasil dihapus.');
+}
 }

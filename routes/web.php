@@ -29,6 +29,7 @@ Route::get('/peran/create', [PeranController::class, 'create'])->name('peran.cre
 Route::post('/peran', [PeranController::class, 'store'])->name('peran.store');
 Route::get('/peran/{peran}/edit', [PeranController::class, 'edit'])->name('peran.edit');
 Route::put('/peran/{peran}', [PeranController::class, 'update'])->name('peran.update');
+Route::delete('/peran/{peran}', [PeranController::class, 'destroy'])->name('peran.destroy');
 
 
 Route::get('/', function () {

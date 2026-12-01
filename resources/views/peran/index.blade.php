@@ -45,10 +45,23 @@
                     <td>{{ $peran->bayaran }}</td>
                     <td>{{ $peran->durasi_kontrak }}</td>
                     <td>{{ $peran->status }}</td>
-                     <td>
+                    <td>
+                        <div class="d-flex gap-2">
+
                         <a href="{{ route('peran.edit', $peran->id) }}"
-                          class="btn btn-warning btn-sm">Edit</a>
-                     </td>
+                            class="btn btn-warning btn-sm">Edit</a>
+
+                        <form action="{{ route('peran.destroy', $peran->id) }}"
+                            method="post" class="d-inline">
+                    
+                 @csrf
+                 @method('DELETE')
+
+                    <button type="submit" class="btn btn-danger btn-sm">Delete
+                 </button>
+    </form>
+ </div>
+</td>
                 </tr>
 
             @endforeach
