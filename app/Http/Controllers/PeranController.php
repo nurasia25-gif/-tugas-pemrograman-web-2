@@ -42,4 +42,31 @@ public function store(Request $request)
 
     return to_route('peran.index')->with('success', 'Data peran berhasil ditambahkan.');
 }
+
+public function edit(Peran $peran)
+{
+    return view('peran.edit', [
+        'title' => 'Edit Data Peran',
+        'peran' => $peran,
+        'aktors' => Aktor::all()
+    ]);
+}
+
+public function update(Request $request, Peran $peran)
+{
+    $validated = $request->validate([
+        'aktor_id' => 'required|exists:aktors,id',
+        'judul_film' => 'required|string',
+        'nama_karakter' => 'required|string',
+        'jenis_peran' => 'required|string',
+        'tahun_film' => 'required|integer',
+        'bayaran' => 'required|numeric',
+        'durasi_kontrak' => 'required|string',
+        'status' => 'required|string',
+    ]);
+
+    $peran->update($validated);
+
+    return to_route('peran.index')->with('success', 'Data peran berhasil diubah.');
+}
 }

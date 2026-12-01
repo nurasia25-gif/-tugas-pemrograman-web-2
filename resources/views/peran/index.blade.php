@@ -29,6 +29,7 @@
                 <th>Bayaran</th>
                 <th>Durasi Kontrak</th>
                 <th>Status</th>
+                <th>Aksi</th>
             </tr>
         </thead>
 
@@ -44,7 +45,12 @@
                     <td>{{ $peran->bayaran }}</td>
                     <td>{{ $peran->durasi_kontrak }}</td>
                     <td>{{ $peran->status }}</td>
+                     <td>
+                        <a href="{{ route('peran.edit', $peran->id) }}"
+                          class="btn btn-warning btn-sm">Edit</a>
+                     </td>
                 </tr>
+
             @endforeach
         </tbody>
     </table>
