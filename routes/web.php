@@ -13,8 +13,11 @@ Route::post('/film', [FilmController::class, 'store'])->name('film.store');
 Route::get('/film/{film}/edit', [FilmController::class, 'edit'])->name('film.edit'); 
 Route::put('/film/{film}', [FilmController::class, 'update'])->name('film.update'); 
 Route::delete('/film/{film}', [FilmController::class, 'destroy'])->name('film.destroy'); 
+
+
 Route::get('/aktor', [AktorController::class, 'index'])->name('aktor.index');
 Route::get('/aktor/create', [AktorController::class, 'create'])->name('aktor.create');
+Route::get('/aktor/{aktor}', [AktorController::class, 'show'])->name('aktor.show');
 Route::post('/aktor', [AktorController::class, 'store'])->name('aktor.store');
 Route::get('/aktor/{aktor}/edit', [AktorController::class, 'edit'])->name('aktor.edit');
 Route::put('/aktor/{aktor}', [AktorController::class, 'update'])->name('aktor.update'); 

@@ -95,6 +95,14 @@ public function destroy(Aktor $aktor)
 
     return to_route('aktor.index')->with('success', 'Data aktor berhasil dihapus.');
 }
+
+public function show(Aktor $aktor)
+{
+    return view('aktor.show', [
+        'title' => 'Detail Aktor',
+        'aktor' => $aktor
+    ]);
+}
 }
 
 

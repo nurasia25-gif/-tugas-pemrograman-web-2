@@ -43,6 +43,8 @@
                      href="{{ route('aktor.edit', $aktor->id) }}">
                      Edit
                     </a>
+                    <a class="btn btn-info btn-sm"
+                        href="{{ route('aktor.show', $aktor->id) }}">Show</a>
 
         <form method="post" class="d-inline"
             action="{{ route('aktor.destroy', $aktor->id) }}">
