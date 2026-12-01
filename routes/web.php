@@ -18,7 +18,7 @@ Route::get('/aktor/create', [AktorController::class, 'create'])->name('aktor.cre
 Route::post('/aktor', [AktorController::class, 'store'])->name('aktor.store');
 Route::get('/aktor/{aktor}/edit', [AktorController::class, 'edit'])->name('aktor.edit');
 Route::put('/aktor/{aktor}', [AktorController::class, 'update'])->name('aktor.update'); 
-
+Route::delete('/aktor/{aktor}', [AktorController::class, 'destroy'])->name('aktor.destroy');
 
 
 Route::get('/', function () {

@@ -88,6 +88,13 @@ public function update(Request $request, Aktor $aktor)
 
     return to_route('aktor.index')->with('success', 'Data aktor berhasil diubah.');
 }
+
+public function destroy(Aktor $aktor)
+{
+    $aktor->delete();
+
+    return to_route('aktor.index')->with('success', 'Data aktor berhasil dihapus.');
+}
 }
 
 

@@ -37,10 +37,26 @@
                     <td>{{ $aktor->negara }}</td>
                     <td>{{ $aktor->jenis_kelamin }}</td>
                     <td>{{ $aktor->biografi }}</td>
-                    <td>
-                         <a class="btn btn-warning btn-sm"
-                              href="{{ route('aktor.edit', $aktor->id) }}">Edit</a>
-                    </td>
+        <td>
+             <div class="d-flex gap-2">
+                <a class="btn btn-warning btn-sm"
+                     href="{{ route('aktor.edit', $aktor->id) }}">
+                     Edit
+                    </a>
+
+        <form method="post" class="d-inline"
+            action="{{ route('aktor.destroy', $aktor->id) }}">
+            @csrf
+            @method('delete')
+
+            <button type="submit"
+                onclick="return confirm('Yakin ingin menghapus data tersebut?')"
+                class="btn btn-sm btn-danger">
+                Delete
+            </button>
+        </form>
+    </div>
+    </td>
                 </tr>
             @endforeach
         </tbody>
