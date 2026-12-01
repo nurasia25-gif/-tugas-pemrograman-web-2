@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\FilmController;
+use App\Http\Controllers\AktorController;
 use Illuminate\Support\Facades\Route;
 
 
@@ -12,6 +13,8 @@ Route::post('/film', [FilmController::class, 'store'])->name('film.store');
 Route::get('/film/{film}/edit', [FilmController::class, 'edit'])->name('film.edit'); 
 Route::put('/film/{film}', [FilmController::class, 'update'])->name('film.update'); 
 Route::delete('/film/{film}', [FilmController::class, 'destroy'])->name('film.destroy'); 
+Route::get('/aktor', [AktorController::class, 'index'])->name('aktor.index');
+    
 
 Route::get('/', function () {
     return to_route('film.index');
