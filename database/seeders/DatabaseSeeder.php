@@ -17,6 +17,8 @@ class DatabaseSeeder extends Seeder
     {
       $this->call([
         FilmSeeder::class,
+        AktorSeeder::class,
+        PeranSeeder::class,
       ]);
 
      
