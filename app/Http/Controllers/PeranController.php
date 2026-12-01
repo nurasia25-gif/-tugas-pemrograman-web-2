@@ -76,4 +76,12 @@ public function destroy(Peran $peran)
 
     return to_route('peran.index')->with('success', 'Data peran berhasil dihapus.');
 }
+
+public function show(Peran $peran)
+{
+    return view('peran.show', [
+        'title' => 'Detail Data Peran',
+        'peran' => $peran->load('aktor')
+    ]);
+}
 }
