@@ -4,6 +4,19 @@
         {{ $title }}
     </x-slot:title>
 
+@if (session('success'))
+    <div class="alert alert-success" role="alert">
+        {{ session('success') }}
+    </div>
+@endif
+
+
+<a class="btn btn-primary my-2 py-2" href="{{ route('peran.create') }}">
+    Tambah Data Peran
+</a>
+
+
+
     <table class="table table-bordered border-dark table-hover">
         <thead>
             <tr>
