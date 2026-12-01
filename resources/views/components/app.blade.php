@@ -41,6 +41,11 @@
                         </a>
                     </li>
 
+                    <li class="nav-item">
+                         <a class="nav-link" href="{{ route('peran.index') }}">
+                             Peran
+                        </a>
+                    </li>
                 </ul>
             </div>
 
