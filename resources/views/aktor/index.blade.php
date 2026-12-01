@@ -5,6 +5,10 @@
         {{ $title }}
     </x-slot:title>
 
+    <a class="btn btn-primary my-2 py-2" href="{{ route('aktor.create') }}">
+    Tambah Data Aktor
+</a>
+
     @if (session('success'))
         <div class="alert alert-success" role="alert">
             {{ session('success') }}

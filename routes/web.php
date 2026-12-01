@@ -14,6 +14,8 @@ Route::get('/film/{film}/edit', [FilmController::class, 'edit'])->name('film.edi
 Route::put('/film/{film}', [FilmController::class, 'update'])->name('film.update'); 
 Route::delete('/film/{film}', [FilmController::class, 'destroy'])->name('film.destroy'); 
 Route::get('/aktor', [AktorController::class, 'index'])->name('aktor.index');
+Route::get('/aktor/create', [AktorController::class, 'create'])->name('aktor.create');
+Route::post('/aktor', [AktorController::class, 'store'])->name('aktor.store');
     
 
 Route::get('/', function () {
