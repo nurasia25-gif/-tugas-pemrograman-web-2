@@ -24,6 +24,7 @@
                 <th>negara</th>
                 <th>jenis_kelamin</th>
                 <th>biografi</th>
+                <th>Aksi</th>
             </tr>
         </thead>
 
@@ -36,6 +37,10 @@
                     <td>{{ $aktor->negara }}</td>
                     <td>{{ $aktor->jenis_kelamin }}</td>
                     <td>{{ $aktor->biografi }}</td>
+                    <td>
+                         <a class="btn btn-warning btn-sm"
+                              href="{{ route('aktor.edit', $aktor->id) }}">Edit</a>
+                    </td>
                 </tr>
             @endforeach
         </tbody>
